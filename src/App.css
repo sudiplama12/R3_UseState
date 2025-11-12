@@ -1,0 +1,17 @@
+button{
+  padding:10px 20px;
+ margin:10px;
+  font-size:1rem;
+  background-color: rgb(9, 9, 9);
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+h1{
+  background-color: gainsboro;
+  width: fit-content;
+  fonrt-size:2rem;
+  padding: 10px 70px;
+  margin
+  :10px auto;
+}
